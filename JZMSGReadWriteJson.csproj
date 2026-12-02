@@ -62,6 +62,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Class1.cs" />
+    <Compile Include="Classes\Search.cs" />
     <Compile Include="MsgBoxExForm.cs">
       <SubType>Form</SubType>
     </Compile>
